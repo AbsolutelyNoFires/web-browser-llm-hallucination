@@ -1,0 +1,17 @@
+[project]
+name = "figment"
+version = "0.1.0"
+description = "A toy web browser where every page is hallucinated by an LLM"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["PySide6>=6.7"]
+
+[project.scripts]
+figment = "figment.__main__:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
